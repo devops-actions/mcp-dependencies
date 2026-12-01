@@ -57,10 +57,10 @@
     "@mcp-dependencies/core": "*"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/vscode": "^1.144.0",
+    "@types/node": "^26.6.11",
+    "@types/vscode": "^1.146.0",
     "esbuild": "^0.28.2",
-    "rimraf": "^6.1.3",
+    "rimraf": "^6.1.4",
     "typescript": "~6.0.3"
   }
 }
